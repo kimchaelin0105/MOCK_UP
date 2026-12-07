@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOCKUP</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="36x36" href="images/favicon.png">
+</head>
+
+<body>
+  <button id="zoom" type="button" aria-label="확대 보기" title="확대 보기">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M14 2h8v8l-3-3-5 5-2-2 5-5zM10 22H2v-8l3 3 5-5 2 2-5 5z" />
+    </svg>
+  </button>
+  <main id="book_section" aria-label="Party Pop 목업 이북">
+    <div class="book_inner">
+      <div id="book_frame">
+        <div class="book"></div>
+      </div>
+    </div>
+    <footer class="controls">
+      <input id="page_slider" type="range" min="1" max="3" value="1" aria-label="펼침면 이동">
+    </footer>
+  </main>
+  <div id="zoom_view" class="zoom_view" role="dialog" aria-modal="true" aria-label="목업 확대 보기" hidden>
+    <button id="close_zoom" type="button">닫기 ×</button>
+    <div class="zoom_scroll" tabindex="0" aria-label="전체 목업 이미지">
+      <div id="zoom_gallery"></div>
+    </div>
+  </div>
+  <script src="js/jquery.min.1.7.js"></script>
+  <script src="js/turn.min.js"></script>
+  <script src="js/book.js?v=20261205-single-page-zoom"></script>
+
+
+  <section class="sparkle-bg">
+    <div class="twinkle-layer" aria-hidden="true">
+      <i class="twinkle" style="--x: 15%; --y: 20%; --delay: 0s"></i>
+      <i class="twinkle" style="--x: 75%; --y: 35%; --delay: .7s"></i>
+      <i class="twinkle" style="--x: 45%; --y: 70%; --delay: 1.3s"></i>
+    </div>
+
+    <div class="section-content">
+      <!-- 기존 섹션 내용 -->
+    </div>
+  </section>
+
+  <!-- </body> 바로 위에 추가 -->
+  <canvas id="star-cursor" aria-hidden="true"></canvas>
+  <script src="js/effects.js"></script>
+</body>
+
+</html>

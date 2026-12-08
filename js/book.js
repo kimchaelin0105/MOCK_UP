@@ -9,11 +9,13 @@
     'desk_pad.png',
     'billboard.png'
   ];
+  // 같은 파일명으로 이미지를 교체해도 배포 후 새 파일을 다시 받도록 버전을 붙입니다.
+  var ASSET_VERSION = '20261208-1';
 
   var book = $('.book');
   PAGE_IMAGES.forEach(function (file, index) {
     var page = $('<div class="page"></div>');
-    page.append($('<img>').attr({ src: 'images/' + file, alt: 'Party Pop 목업 ' + (index + 1), draggable: 'false' }));
+    page.append($('<img>').attr({ src: 'images/' + file + '?v=' + ASSET_VERSION, alt: 'Party Pop 목업 ' + (index + 1), draggable: 'false' }));
     book.append(page);
   });
 
